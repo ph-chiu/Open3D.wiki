@@ -1,4 +1,3 @@
-## Segmentation fault
 ### Open3D, Python and System information
 - Operating system: Windows 11 64-bit
 - Python version: Python 3.8.10
